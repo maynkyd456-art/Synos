@@ -1,0 +1,8 @@
+{
+  "name": "Remix Stream Plus",
+  "description": "Stream Plus is a dark cinema movie streaming app featuring 1,000+ movies including 2026 blockbusters, coming-soon countdowns, offline downloads, and city-tailored settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

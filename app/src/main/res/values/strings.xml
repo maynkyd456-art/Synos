@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Stream Plus</string>
+    <string name="brand_stream">STREAM</string>
+    <string name="brand_plus">PLUS</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_coming_soon">Waiting</string>
+    <string name="tab_search">Search</string>
+    <string name="tab_downloads">Downloads</string>
+    <string name="tab_settings">Settings</string>
+</resources>
